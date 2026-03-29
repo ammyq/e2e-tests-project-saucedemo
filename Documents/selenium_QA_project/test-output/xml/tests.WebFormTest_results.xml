@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="selenium_QA_project"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="1.994">
+    <properties></properties>
+
+
+
+            <testcase
+                name="testFormSubmission"
+                time="1.994"
+                classname="tests.WebFormTest">
+            </testcase>
+</testsuite>
