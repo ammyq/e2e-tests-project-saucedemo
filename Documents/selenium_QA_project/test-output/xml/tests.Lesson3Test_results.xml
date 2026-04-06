@@ -12,6 +12,6 @@
             <testcase
                 name="testFirefox"
                 time="2.213"
-                classname="tests.Lesson3Test">
+                classname="nonrelatedTests.Lesson3Test">
             </testcase>
 </testsuite>

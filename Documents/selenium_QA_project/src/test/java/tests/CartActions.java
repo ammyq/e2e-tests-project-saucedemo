@@ -3,7 +3,7 @@ package tests;
 import Pages.LoginFormPage;
 import Pages.ProductsFormPage;
 import Pages.CartFormPage;
-import Pages.Screenshot;
+import utils.Screenshot;
 import org.testng.ITestResult;
 import org.testng.annotations.Test;
 import org.testng.annotations.AfterMethod;
@@ -15,7 +15,7 @@ import org.openqa.selenium.chrome.ChromeOptions;
 import java.util.HashMap;
 import java.util.Map;
 
-public class AddVerifyRemoveItem {
+public class CartActions {
     WebDriver driver;
 
     @Test

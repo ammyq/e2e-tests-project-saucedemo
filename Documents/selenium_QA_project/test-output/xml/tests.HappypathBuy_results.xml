@@ -12,6 +12,6 @@
             <testcase
                 name="testFirefox"
                 time="9.881"
-                classname="tests.HappypathBuy">
+                classname="nonrelatedTests.HappypathBuy">
             </testcase>
 </testsuite>

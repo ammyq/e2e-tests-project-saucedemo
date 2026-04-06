@@ -1,4 +1,4 @@
-package tests;
+package nonrelatedTests;
 
 import org.junit.jupiter.api.AfterEach;
 import org.openqa.selenium.*;
