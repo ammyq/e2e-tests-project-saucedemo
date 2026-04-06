@@ -23,23 +23,23 @@
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- tests.noUserProvided -->
-      <class name="tests.AddVerifyRemoveItem">
-        <test-method signature="AddVerifyRemoveItemTest()[pri:0, instance:tests.AddVerifyRemoveItem@59717824]" started-at="2026-03-29T20:48:47 IST" name="AddVerifyRemoveItemTest" finished-at="2026-03-29T20:48:49 IST" duration-ms="2710" status="PASS">
+      <class name="tests.CartActions">
+        <test-method signature="AddVerifyRemoveItemTest()[pri:0, instance:tests.CartActions@59717824]" started-at="2026-03-29T20:48:47 IST" name="AddVerifyRemoveItemTest" finished-at="2026-03-29T20:48:49 IST" duration-ms="2710" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AddVerifyRemoveItemTest -->
-        <test-method is-config="true" signature="teardown(org.testng.ITestResult)[pri:0, instance:tests.AddVerifyRemoveItem@59717824]" started-at="2026-03-29T20:48:49 IST" name="teardown" finished-at="2026-03-29T20:48:49 IST" duration-ms="134" status="PASS">
+        <test-method is-config="true" signature="teardown(org.testng.ITestResult)[pri:0, instance:tests.CartActions@59717824]" started-at="2026-03-29T20:48:49 IST" name="teardown" finished-at="2026-03-29T20:48:49 IST" duration-ms="134" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=AddVerifyRemoveItemTest status=SUCCESS method=AddVerifyRemoveItem.AddVerifyRemoveItemTest()[pri:0, instance:tests.AddVerifyRemoveItem@59717824] output={null}]]]>
+                <![CDATA[[TestResult name=AddVerifyRemoveItemTest status=SUCCESS method=AddVerifyRemoveItem.AddVerifyRemoveItemTest()[pri:0, instance:tests.CartActions@59717824] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
-      </class> <!-- tests.AddVerifyRemoveItem -->
+      </class> <!-- tests.CartActions -->
       <class name="tests.noPassProvided">
         <test-method signature="NoUserFilled()[pri:0, instance:tests.noPassProvided@4f9a3314]" started-at="2026-03-29T20:49:15 IST" name="NoUserFilled" finished-at="2026-03-29T20:49:17 IST" duration-ms="2601" status="PASS">
           <reporter-output>
@@ -57,12 +57,12 @@
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- tests.noPassProvided -->
-      <class name="tests.WebFormTest">
-        <test-method signature="testFormSubmission()[pri:0, instance:tests.WebFormTest@1b68b9a4]" started-at="2026-03-29T20:49:13 IST" name="testFormSubmission" finished-at="2026-03-29T20:49:15 IST" duration-ms="1948" status="PASS">
+      <class name="nonrelatedTests.WebFormTest">
+        <test-method signature="testFormSubmission()[pri:0, instance:nonrelatedTests.WebFormTest@1b68b9a4]" started-at="2026-03-29T20:49:13 IST" name="testFormSubmission" finished-at="2026-03-29T20:49:15 IST" duration-ms="1948" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testFormSubmission -->
-      </class> <!-- tests.WebFormTest -->
+      </class> <!-- nonrelatedTests.WebFormTest -->
       <class name="tests.SuccessfulLoginTest">
         <test-method signature="AddingItem()[pri:0, instance:tests.SuccessfulLoginTest@64d2d351]" started-at="2026-03-29T20:49:10 IST" name="AddingItem" finished-at="2026-03-29T20:49:12 IST" duration-ms="2401" status="PASS">
           <reporter-output>
@@ -80,18 +80,18 @@
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- tests.SuccessfulLoginTest -->
-      <class name="tests.Lesson4Test">
-        <test-method signature="testFirefox()[pri:0, instance:tests.Lesson4Test@6b53e23f]" started-at="2026-03-29T20:49:01 IST" name="testFirefox" finished-at="2026-03-29T20:49:10 IST" duration-ms="8904" status="PASS">
+      <class name="nonrelatedTests.Lesson4Test">
+        <test-method signature="testFirefox()[pri:0, instance:nonrelatedTests.Lesson4Test@6b53e23f]" started-at="2026-03-29T20:49:01 IST" name="testFirefox" finished-at="2026-03-29T20:49:10 IST" duration-ms="8904" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testFirefox -->
-      </class> <!-- tests.Lesson4Test -->
-      <class name="tests.HappypathBuy">
-        <test-method signature="testFirefox()[pri:0, instance:tests.HappypathBuy@255b53dc]" started-at="2026-03-29T20:48:49 IST" name="testFirefox" finished-at="2026-03-29T20:48:59 IST" duration-ms="9356" status="PASS">
+      </class> <!-- nonrelatedTests.Lesson4Test -->
+      <class name="nonrelatedTests.HappypathBuy">
+        <test-method signature="testFirefox()[pri:0, instance:nonrelatedTests.HappypathBuy@255b53dc]" started-at="2026-03-29T20:48:49 IST" name="testFirefox" finished-at="2026-03-29T20:48:59 IST" duration-ms="9356" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testFirefox -->
-      </class> <!-- tests.HappypathBuy -->
+      </class> <!-- nonrelatedTests.HappypathBuy -->
       <class name="tests.wrongPasswordTest">
         <test-method signature="NoUserFilled()[pri:0, instance:tests.wrongPasswordTest@491666ad]" started-at="2026-03-29T20:49:20 IST" name="NoUserFilled" finished-at="2026-03-29T20:49:23 IST" duration-ms="2204" status="PASS">
           <reporter-output>
@@ -109,12 +109,12 @@
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- tests.wrongPasswordTest -->
-      <class name="tests.Lesson3Test">
-        <test-method signature="testFirefox()[pri:0, instance:tests.Lesson3Test@1dd92fe2]" started-at="2026-03-29T20:48:59 IST" name="testFirefox" finished-at="2026-03-29T20:49:01 IST" duration-ms="2158" status="PASS">
+      <class name="nonrelatedTests.Lesson3Test">
+        <test-method signature="testFirefox()[pri:0, instance:nonrelatedTests.Lesson3Test@1dd92fe2]" started-at="2026-03-29T20:48:59 IST" name="testFirefox" finished-at="2026-03-29T20:49:01 IST" duration-ms="2158" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testFirefox -->
-      </class> <!-- tests.Lesson3Test -->
+      </class> <!-- nonrelatedTests.Lesson3Test -->
     </test> <!-- selenium_QA_project -->
   </suite> <!-- Default Suite -->
 </testng-results>

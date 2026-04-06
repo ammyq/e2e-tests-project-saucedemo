@@ -12,6 +12,6 @@
             <testcase
                 name="testFormSubmission"
                 time="1.994"
-                classname="tests.WebFormTest">
+                classname="nonrelatedTests.WebFormTest">
             </testcase>
 </testsuite>
